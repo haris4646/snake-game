@@ -1,0 +1,115 @@
+
+   /* Reset and basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.game-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+h1 {
+    color: #667eea;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Score board styling */
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.score-board p {
+    color: #555;
+}
+
+.score-board span {
+    color: #667eea;
+}
+
+/* Game board (canvas) styling */
+#gameBoard {
+    border: 3px solid #667eea;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Game over message styling */
+.game-over {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fff3cd;
+    border: 2px solid #ffc107;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.game-over.hidden {
+    display: none;
+}
+
+.game-over h2 {
+    color: #d9534f;
+    margin-bottom: 10px;
+}
+
+.game-over p {
+    font-size: 1.3em;
+    margin-bottom: 15px;
+}
+
+/* Restart button styling */
+#restartBtn {
+    background-color: #667eea;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1em;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+#restartBtn:hover {
+    background-color: #764ba2;
+    transform: scale(1.05);
+}
+
+#restartBtn:active {
+    transform: scale(0.95);
+}
+
+/* Instructions styling */
+.instructions {
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.9em;
+}
+
+.instructions p {
+    margin: 5px 0;
+}
